@@ -16,6 +16,7 @@ This repository follows the dev repo standard.
 ```sh
 pnpm check        # the done-set: typecheck, lint, fmt:check, test
 pnpm test
+pnpm test:e2e     # end-to-end: /new keeps model + thinking level, via pi RPC; needs pi and auth
 pnpm typecheck
 pnpm lint
 pnpm fmt          # rewrites files, Markdown included

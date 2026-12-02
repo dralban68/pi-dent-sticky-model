@@ -33,6 +33,12 @@
         "max-lines": "off",
         "max-lines-per-function": "off"
       }
+    },
+    {
+      "files": ["e2e/**"],
+      "rules": {
+        "no-console": "off"
+      }
     }
   ]
 }

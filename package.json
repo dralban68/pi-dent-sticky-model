@@ -24,6 +24,7 @@
   "type": "module",
   "scripts": {
     "test": "node --test --test-timeout=30000 test/",
+    "test:e2e": "node e2e/rpc-new-session.mjs",
     "typecheck": "tsc --noEmit",
     "lint": "oxlint .",
     "fmt": "oxfmt .",
