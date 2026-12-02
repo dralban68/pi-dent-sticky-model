@@ -1,0 +1,58 @@
+{
+  "name": "pi-dent-sticky-model",
+  "version": "0.1.0",
+  "description": "A pi extension that keeps the previous session's model and thinking level across /new",
+  "keywords": [
+    "model",
+    "pi-extension",
+    "pi-package",
+    "thinking-level"
+  ],
+  "homepage": "https://github.com/dralban68/pi-dent-sticky-model#readme",
+  "bugs": "https://github.com/dralban68/pi-dent-sticky-model/issues",
+  "license": "MIT",
+  "author": "Chris B <dralban68@protonmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dralban68/pi-dent-sticky-model.git"
+  },
+  "files": [
+    "index.ts",
+    "lib/",
+    "specs/"
+  ],
+  "type": "module",
+  "scripts": {
+    "test": "node --test --test-timeout=30000 test/",
+    "typecheck": "tsc --noEmit",
+    "lint": "oxlint .",
+    "fmt": "oxfmt .",
+    "fmt:check": "oxfmt --check .",
+    "check": "pnpm typecheck && pnpm lint && pnpm fmt:check && pnpm test"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-agent-core": "1.7.0",
+    "@earendil-works/pi-ai": "1.7.0",
+    "@earendil-works/pi-coding-agent": "1.7.0",
+    "@earendil-works/pi-tui": "1.7.0",
+    "@types/node": "^26.6.6",
+    "oxfmt": "^0.77.0",
+    "oxlint": "^1.93.0",
+    "typescript": "^7.0.2"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-agent-core": "*",
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  },
+  "engines": {
+    "node": ">=26"
+  },
+  "packageManager": "pnpm@12.18.0",
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}
