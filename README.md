@@ -16,3 +16,5 @@ Published to npm as [`pi-dent-sticky-model`](https://www.npmjs.com/package/pi-de
 - Notifies `No auth for <provider>/<modelId>` when the model's provider has no working
   authentication; an unknown model is skipped silently.
 - Details: [specs/sticky-model.md](specs/sticky-model.md).
+
+> Note (non-normative): verified end-to-end with e2e/rpc-new-session.mjs.
