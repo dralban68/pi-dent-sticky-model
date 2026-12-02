@@ -1,6 +1,6 @@
 {
   "name": "pi-dent-sticky-model",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A pi extension that keeps the previous session's model and thinking level across /new",
   "keywords": [
     "model",
