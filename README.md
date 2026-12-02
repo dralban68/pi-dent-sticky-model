@@ -17,4 +17,3 @@ Published to npm as [`pi-dent-sticky-model`](https://www.npmjs.com/package/pi-de
   authentication; an unknown model is skipped silently.
 - Details: [specs/sticky-model.md](specs/sticky-model.md).
 
-> Note (non-normative): verified end-to-end with e2e/rpc-new-session.mjs.
